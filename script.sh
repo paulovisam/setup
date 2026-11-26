@@ -265,6 +265,11 @@ APT_APPS=(
   gnome-sushi
   mysql-client
   minidlna
+  python3.12-dev
+  pkg-config
+  libpq-dev
+  libssl-dev
+  libffi-dev
 )
 
 log "Instalando pacotes apt..."
